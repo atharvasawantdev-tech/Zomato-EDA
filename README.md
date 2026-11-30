@@ -125,3 +125,6 @@ Dining is the largest category and has the highest total votes, while Buffet has
 - The "other" category has just 8 records, so its averages are less reliable.
 - Some restaurants (for example, Onesta) appear more than once under different categories.
 - The link between online ordering and ratings is an association, not proof of cause.
+
+## Author
+Atharva Sawant
